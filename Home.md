@@ -4,7 +4,7 @@
 * [Linux](https://github.com/blrk/learn-devops.io/blob/master/setup/README.md)
 * [Mac](https://github.com/blrk/learn-devops.io/wiki/Mac-Setup#setting-up-docker-on-mac-environment)
 ### Setting up vagrant
-* [Mac]()
+* [Mac](https://github.com/blrk/learn-devops.io/wiki/Vagrant-Mac-Setup)
 ### Tweak book-ms configs
 * [Vagrant file](https://github.com/blrk/learn-devops.io/blob/master/misc/Vagrant)
 * [Shell script file](https://github.com/blrk/learn-devops.io/blob/master/misc/bootbootstrap.sh)
