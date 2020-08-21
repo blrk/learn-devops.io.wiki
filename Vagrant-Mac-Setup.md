@@ -26,7 +26,7 @@ brew cask install vagrant
 ```
 ### Setting up Vagrant Environment
 * Its time to setup Vagrant project environment, run the commands below to create a project folder in your home directory
-* for projectName use the vm you are goin 
+* for projectName use the vm you are going to use with.  
 ``` bash
 mkdir ~/vms
 mkdir ~/vms/<project-name>
@@ -38,6 +38,10 @@ touch ~/vms/<project-name>/Vagrantfile
 * Suppose if you want to install a different distro such as Centos use <b>centos/7</b>
 ``` bash
 vagrant init ubuntu/bionic64
+```
+for alpine 
+```
+vagrant init alpine/alpine64
 ```
 ```
 A `Vagrantfile` has been placed in this directory. You are now
