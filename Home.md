@@ -6,7 +6,7 @@
 ### Setting up vagrant
 * [Mac](https://github.com/blrk/learn-devops.io/wiki/Vagrant-Mac-Setup)
 * [Linux](https://github.com/blrk/learn-devops.io/edit/master/setup/README.md)
+* [Windows]()
 ### Tweak book-ms configs
 * [Vagrant file](https://github.com/blrk/learn-devops.io/blob/master/misc/Vagrant)
 * [Shell script file](https://github.com/blrk/learn-devops.io/blob/master/misc/bootbootstrap.sh)
-* [Script for alpine]()
