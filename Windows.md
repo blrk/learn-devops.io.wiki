@@ -3,6 +3,7 @@ To access docker on windows you need docker toolbox or docker desktop. Get the b
 <br>
 [Docker Desktop](https://hub.docker.com/editions/community/docker-ce-desktop-windows/)   
 [Docker Toolbox](https://github.com/docker/toolbox/releases)<br>
+**For Toolbox Installation**<br><p>
 Download the latest version of Docker Toolbox **.exe** file.
 Install Docker Toolbox by double-clicking the installer.<br>
 The installer launches the “Setup - Docker Toolbox” dialog.<br>
@@ -44,4 +45,4 @@ The terminal does several things to set up Docker Toolbox for you. When it is do
  To try something more ambitious, you can run an Ubuntu container with:
   $ docker run -it ubuntu bash
 ```
-
+**For Docker Desktop kindly follow this page:[Docker Desktop Installation](https://docs.docker.com/docker-for-windows/install-windows-home/)**
