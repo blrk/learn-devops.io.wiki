@@ -10,3 +10,5 @@
 ### Tweak book-ms configs
 * [Vagrant file](https://github.com/blrk/learn-devops.io/blob/master/misc/Vagrant)
 * [Shell script file](https://github.com/blrk/learn-devops.io/blob/master/misc/bootbootstrap.sh)
+### Setting up the CI/CD pipeline
+
