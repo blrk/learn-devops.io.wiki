@@ -11,4 +11,5 @@
 * [Vagrant file](https://github.com/blrk/learn-devops.io/blob/master/misc/Vagrant)
 * [Shell script file](https://github.com/blrk/learn-devops.io/blob/master/misc/bootbootstrap.sh)
 ### Setting up the CI/CD pipeline
-
+* [Install Jenkins](https://github.com/blrk/learn-devops.io/blob/master/setup/install-jenkins.md)
+* [Create my first Jenkins Job](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/my-first-jenkins-job.md)
