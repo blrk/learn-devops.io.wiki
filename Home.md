@@ -15,3 +15,4 @@
 * [Create my first Jenkins Job](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/my-first-jenkins-job.md)
 * [Install git and Maven](https://github.com/blrk/learn-devops.io/blob/master/setup/install-git-maven.md)
 * [Create your first Maven Build](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Create-maven-build.md)
+* [Install Apache Tomcat Server](https://github.com/blrk/learn-devops.io/blob/master/setup/install-tomcat.md)
