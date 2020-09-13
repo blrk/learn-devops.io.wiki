@@ -19,3 +19,4 @@
 * [Deploy a War file in Tomcat](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-warfile.md)
 * [Track the code and Deploy into a VM](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Track-code-change-and-deploy.md)
 * [Install Docker in a VM](https://github.com/blrk/learn-devops.io/blob/master/setup/install-docker.md)
+* [Connect Docker VM to Jenkins server](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/connect-jenkins-with-docker.md)
