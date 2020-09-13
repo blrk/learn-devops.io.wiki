@@ -1,6 +1,6 @@
 # Welcome to the learn-devops.io wiki!
 
-### Setting up the DevOps environment
+### Setting up the Local DevOps environment
 * [Linux](https://github.com/blrk/learn-devops.io/blob/master/setup/README.md)
 * [Mac](https://github.com/blrk/learn-devops.io/wiki/Mac-Setup#setting-up-docker-on-mac-environment)
 * [Windows](https://github.com/blrk/learn-devops.io/wiki/Windows)
