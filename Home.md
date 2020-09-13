@@ -17,3 +17,4 @@
 * [Create your first Maven Build](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Create-maven-build.md)
 * [Install Apache Tomcat Server](https://github.com/blrk/learn-devops.io/blob/master/setup/install-tomcat.md)
 * [Deploy a War file in Tomcat](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-warfile.md)
+* [Track the code and Deploy into a VM](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Track-code-change-and-deploy.md)
