@@ -21,3 +21,4 @@
 * [Install Docker in a VM](https://github.com/blrk/learn-devops.io/blob/master/setup/install-docker.md)
 * [Connect Docker VM to Jenkins server](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/connect-jenkins-with-docker.md)
 * [Copy deployment files into Docker VM and run a container](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/copy-deployment-files-dockerVM.md)
+* [Deploy a container using Jenkins](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-container-using-jenkins.md)
