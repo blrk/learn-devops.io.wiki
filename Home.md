@@ -22,3 +22,5 @@
 * [Connect Docker VM to Jenkins server](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/connect-jenkins-with-docker.md)
 * [Copy deployment files into Docker VM and run a container](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/copy-deployment-files-dockerVM.md)
 * [Deploy a container using Jenkins](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-container-using-jenkins.md)
+* [Setup Ansible host ](https://github.com/blrk/learn-devops.io/blob/master/setup/install-ansible.md)
+* [Integrate ansible with Jenkins and Test using a job ](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/integrate-ansible-jenkins.md)
