@@ -15,6 +15,7 @@
 * [Create my first Jenkins Job](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/my-first-jenkins-job.md)
 * [Install git and Maven](https://github.com/blrk/learn-devops.io/blob/master/setup/install-git-maven.md)
 * [Create your first Maven Build](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Create-maven-build.md)
+#### Deploy on a VM
 * [Install Apache Tomcat Server](https://github.com/blrk/learn-devops.io/blob/master/setup/install-tomcat.md)
 * [Deploy a War file in Tomcat](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-warfile.md)
 * [Track the code and Deploy into a VM](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Track-code-change-and-deploy.md)
