@@ -27,3 +27,4 @@
 #### Deploy using Ansible
 * [Setup Ansible host ](https://github.com/blrk/learn-devops.io/blob/master/setup/install-ansible.md)
 * [Integrate ansible with Jenkins and Test using a job ](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/integrate-ansible-jenkins.md)
+* [Create and run docker image using a playbook](https://github.com/blrk/learn-devops.io/blob/master/ansible/create-tomcat-image-and-run.md)
