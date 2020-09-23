@@ -19,6 +19,7 @@
 * [Install Apache Tomcat Server](https://github.com/blrk/learn-devops.io/blob/master/setup/install-tomcat.md)
 * [Deploy a War file in Tomcat](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Deploy-warfile.md)
 * [Track the code and Deploy into a VM](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/Track-code-change-and-deploy.md)
+#### Deploy on Docker
 * [Install Docker in a VM](https://github.com/blrk/learn-devops.io/blob/master/setup/install-docker.md)
 * [Connect Docker VM to Jenkins server](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/connect-jenkins-with-docker.md)
 * [Copy deployment files into Docker VM and run a container](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/copy-deployment-files-dockerVM.md)
