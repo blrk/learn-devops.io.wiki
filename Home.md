@@ -31,3 +31,4 @@
 * [Deploy a container using ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/deploy-using-ansible.md)
 * [Delete a running container and run new when code changes using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/delete-existing-container-create-ansible.md)
 * [Integerate DockerHub with Ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/docker-hub-integeration.md)
+* [Create and push the image to DockerHub using ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/Create%20push-image-dockerhub.md)
