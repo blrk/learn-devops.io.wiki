@@ -29,3 +29,4 @@
 * [Integrate ansible with Jenkins and Test using a job ](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/integrate-ansible-jenkins.md)
 * [Create and run docker image using a playbook](https://github.com/blrk/learn-devops.io/blob/master/ansible/create-tomcat-image-and-run.md)
 * [Deploy a container using ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/deploy-using-ansible.md)
+* [Delete a running container and run new when code changes using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/delete-existing-container-create-ansible.md)
