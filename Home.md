@@ -32,4 +32,4 @@
 * [Delete a running container and run new when code changes using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/delete-existing-container-create-ansible.md)
 * [Integerate DockerHub with Ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/docker-hub-integeration.md)
 * [Create and push the image to DockerHub using ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/Create%20push-image-dockerhub.md)
-* [enkins Job to create a Docker container using Ansible playbook](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/job-create-docker-container-through-ansible.md)
+* [Jenkins Job to create a Docker container using Ansible playbook](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/job-create-docker-container-through-ansible.md)
