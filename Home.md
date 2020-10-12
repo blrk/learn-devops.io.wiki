@@ -33,3 +33,5 @@
 * [Integerate DockerHub with Ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/docker-hub-integeration.md)
 * [Create and push the image to DockerHub using ansible](https://github.com/blrk/learn-devops.io/blob/master/ansible/Create%20push-image-dockerhub.md)
 * [Jenkins Job to create a Docker container using Ansible playbook](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/job-create-docker-container-through-ansible.md)
+#### Setting up - Kubernetes cluster on AWS 
+* [Setting up - Kubernetes cluster ](https://github.com/blrk/learn-docker.io/blob/master/setup-k8-management-node.md)
