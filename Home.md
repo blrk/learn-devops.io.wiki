@@ -35,3 +35,4 @@
 * [Jenkins Job to create a Docker container using Ansible playbook](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/job-create-docker-container-through-ansible.md)
 #### Setting up - Kubernetes cluster on AWS 
 * [Setting up - Kubernetes cluster ](https://github.com/blrk/learn-docker.io/blob/master/setup-k8-management-node.md)
+* [Create my first service using yaml files](https://github.com/blrk/learn-devops.io/blob/master/Kubernetes/kits-app.md)
