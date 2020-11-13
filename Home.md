@@ -38,3 +38,4 @@
 * [Create my first service using yaml files](https://github.com/blrk/learn-devops.io/blob/master/Kubernetes/kits-app.md)
 * [Integrate Kubernetes cluster with Ansible](https://github.com/blrk/learn-devops.io/blob/master/Kubernetes/kub-ansible-integrate.md)
 * [Create Continuous Deployment Job using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/cd-job-ansible.md)
+* [Create Continuous Integration Job using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/CI-Ansible.md)
