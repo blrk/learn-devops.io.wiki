@@ -39,3 +39,4 @@
 * [Integrate Kubernetes cluster with Ansible](https://github.com/blrk/learn-devops.io/blob/master/Kubernetes/kub-ansible-integrate.md)
 * [Create Continuous Deployment Job using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/cd-job-ansible.md)
 * [Create Continuous Integration Job using Ansible](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/CI-Ansible.md)
+* [Integerating Jenkins CI/CD job to deploy in a kub-cluster](https://github.com/blrk/learn-devops.io/blob/master/jenkins-jobs/integerate-CI-CD.md)
